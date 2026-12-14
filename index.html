@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perahu Bersama - Kelompok 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+  <canvas id="gameCanvas" width="640" height="700"></canvas>
+
+  <!-- HUD Atas -->
+  <div id="hudTop" class="hud-top hidden">
+    <div class="badge" id="statusBadge">🚣 Ayo dayung serentak!</div>
+    <div class="badge">
+      <span id="timerText">⏱️ 00.0s</span>
+      <button class="btn-mini" id="btnMenu">Menu</button>
+    </div>
+  </div>
+
+  <!-- Tombol Kontrol Visual Bawah -->
+  <div id="hudControls" class="hud-controls hidden">
+    <div class="paddle-group" id="leftKeysUI"></div>
+    <div class="paddle-group" id="rightKeysUI"></div>
+  </div>
+
+  <!-- Main Menu -->
+  <div id="mainMenu" class="overlay">
+    <div class="title">PERAHU BERSAMA</div>
+    <div class="subtitle">
+      Dayung secara serentak untuk menjaga arah perahu melewati arus deras dan batu karang menuju garis Finish!
+    </div>
+    <div class="mode-label">PILIH JUMLAH PEMAIN:</div>
+    <div class="mode-selector">
+      <button class="mode-btn selected" id="m2">👥 2 Pemain</button>
+      <button class="mode-btn" id="m4">👥 4 Pemain</button>
+      <button class="mode-btn" id="m6">👥 6 Pemain</button>
+    </div>
+    <button class="play-btn" id="btnStart">▶ MULAI BERMAIN</button>
+    <div class="controls-box" id="menuKeyPreview"></div>
+  </div>
+
+  <!-- Victory / Lose Screen -->
+  <div id="resultScreen" class="overlay hidden">
+    <div class="title" id="resultTitle">BERHASIL FINISH!</div>
+    <div class="subtitle" id="resultDesc">Kerja sama tim yang luar biasa!</div>
+    <div class="result-actions">
+      <button class="play-btn" id="btnRestart">↻ MAIN LAGI</button>
+      <button class="mode-btn" id="btnResultMenu">🏠 MENU UTAMA</button>
+    </div>
+  </div>
+</div>
+
+<!-- Urutan pemanggilan script wajib seperti di bawah ini -->
+<script src="level.js"></script>
+<script src="input.js"></script>
+<script src="physics.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
